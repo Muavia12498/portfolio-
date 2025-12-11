@@ -1,10 +1,14 @@
   
    import React from 'react'
+   import AboutHero from '../component/AboutHero'
+   import Goals from '../component/goal'
+  
    
    export default function About() {
      return (
        <div className='pt-20'>
-         this is about page 
+        <AboutHero/>
+        <Goals/>
        </div>
      )
    }
