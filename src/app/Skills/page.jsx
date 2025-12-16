@@ -7,7 +7,7 @@ import Services from '../component/Serlvice'
   
   export default function Skils() {
     return (
-      <div className='pt-20'>
+      <div className=''>
       <Heroskilss/>
       <Joureney/>
       <Services/>

@@ -22,7 +22,7 @@
           const [open, isopen]= useState(false)
 
     return (
-      <nav className="  bg-[#1E293B] border-b w-full   h-20 gap-x-40 md:gap-x-4  top-0 z-50     fixed     shadow-lg  border-stone-50  py-2 flex justify-around items-center ">
+      <nav className="  bg-[#1E293B] border-b w-full   h-20 gap-x-40 md:gap-x-4  top-0  z-50      sticky       shadow-lg  border-stone-50  py-2 flex justify-around items-center ">
         <div>
           <h1 className={`  ${popins.className} font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl text-[#FFFFFF] `}>
             MK
